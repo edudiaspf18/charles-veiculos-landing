@@ -1,0 +1,15 @@
+{
+  "id": "mobi-trekking",
+  "marca": "Fiat",
+  "modelo": "Mobi Trekking 1.0",
+  "ano": "2024/25",
+  "km": 46849,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 66900,
+  "preco_formatado": "R$ 66.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

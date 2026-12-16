@@ -1,0 +1,15 @@
+{
+  "id": "fox-comfort",
+  "marca": "Volkswagen",
+  "modelo": "Fox 1.6 Comfort",
+  "ano": "2016/16",
+  "km": 128964,
+  "motor": "1.6 Flex",
+  "cambio": "Manual",
+  "preco": 49900,
+  "preco_formatado": "R$ 49.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

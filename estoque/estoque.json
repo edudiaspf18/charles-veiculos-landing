@@ -1,0 +1,392 @@
+[
+  {
+    "id": "creta-limited",
+    "marca": "Hyundai",
+    "modelo": "Creta Limited",
+    "ano": "2023/24",
+    "km": 39000,
+    "motor": "1.0 Turbo",
+    "cambio": "Automático",
+    "preco": 122900,
+    "preco_formatado": "R$ 122.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "discovery-hse",
+    "marca": "Land Rover",
+    "modelo": "Discovery TD6 HSE Blindada",
+    "ano": "2019/20",
+    "km": 98631,
+    "motor": "3.0 Diesel",
+    "cambio": "Automático",
+    "preco": 279900,
+    "preco_formatado": "R$ 279.900,00",
+    "tag": "Blindada",
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "creta-comfort",
+    "marca": "Hyundai",
+    "modelo": "Creta Comfort",
+    "ano": "2023/24",
+    "km": 69440,
+    "motor": "1.0 Turbo",
+    "cambio": "Automático",
+    "preco": 112900,
+    "preco_formatado": "R$ 112.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "nivus-highline",
+    "marca": "Volkswagen",
+    "modelo": "Nivus Highline TSI",
+    "ano": "2022/22",
+    "km": 70369,
+    "motor": "1.0 Turbo TSI",
+    "cambio": "Automático",
+    "preco": 109900,
+    "preco_formatado": "R$ 109.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "f1000-s-mwm",
+    "marca": "Ford",
+    "modelo": "F1000 S MWM Diesel",
+    "ano": "1991/91",
+    "km": null,
+    "motor": "3.9 MWM Diesel",
+    "cambio": "Manual",
+    "preco": 89900,
+    "preco_formatado": "R$ 89.900,00",
+    "tag": "Clássico",
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "argo-drive",
+    "marca": "Fiat",
+    "modelo": "Argo Drive 1.0",
+    "ano": "2025/26",
+    "km": 43057,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 80900,
+    "preco_formatado": "R$ 80.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "celta-lt",
+    "marca": "Chevrolet",
+    "modelo": "Celta LT 1.0",
+    "ano": "2014/15",
+    "km": 110196,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 40900,
+    "preco_formatado": "R$ 40.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "toro-freedom",
+    "marca": "Fiat",
+    "modelo": "Toro Freedom 4x4",
+    "ano": "2017/17",
+    "km": 103224,
+    "motor": "2.0 Turbo Diesel",
+    "cambio": "Manual",
+    "preco": 79900,
+    "preco_formatado": "R$ 79.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "hb20-comfort",
+    "marca": "Hyundai",
+    "modelo": "HB20 Comfort 1.0",
+    "ano": "2019/19",
+    "km": 90817,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 59900,
+    "preco_formatado": "R$ 59.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "mobi-like-2023",
+    "marca": "Fiat",
+    "modelo": "Mobi Like 1.0",
+    "ano": "2023/24",
+    "km": 61779,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 55900,
+    "preco_formatado": "R$ 55.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "onix-lt2",
+    "marca": "Chevrolet",
+    "modelo": "Onix LT2 1.0",
+    "ano": "2025/25",
+    "km": 35955,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 72900,
+    "preco_formatado": "R$ 72.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "gol-special",
+    "marca": "Volkswagen",
+    "modelo": "Gol Special MB 1.0",
+    "ano": "2015/16",
+    "km": 133265,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 42900,
+    "preco_formatado": "R$ 42.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "mobi-like-2024",
+    "marca": "Fiat",
+    "modelo": "Mobi Like 1.0",
+    "ano": "2024/25",
+    "km": 30292,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 61900,
+    "preco_formatado": "R$ 61.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "tiggo-5x",
+    "marca": "Caoa Chery",
+    "modelo": "Tiggo 5X T",
+    "ano": "2020/21",
+    "km": 134043,
+    "motor": "1.5 Turbo Flex",
+    "cambio": "Automático CVT",
+    "preco": 82900,
+    "preco_formatado": "R$ 82.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "fox-comfort",
+    "marca": "Volkswagen",
+    "modelo": "Fox 1.6 Comfort",
+    "ano": "2016/16",
+    "km": 128964,
+    "motor": "1.6 Flex",
+    "cambio": "Manual",
+    "preco": 49900,
+    "preco_formatado": "R$ 49.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "kicks-sv",
+    "marca": "Nissan",
+    "modelo": "Kicks SV CVT 1.6",
+    "ano": "2017/18",
+    "km": 110482,
+    "motor": "1.6 Flex",
+    "cambio": "Automático CVT",
+    "preco": 78900,
+    "preco_formatado": "R$ 78.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "ka-se",
+    "marca": "Ford",
+    "modelo": "Ka SE 1.0",
+    "ano": "2018/19",
+    "km": 127642,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 44900,
+    "preco_formatado": "R$ 44.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "toro-freedom-2022",
+    "marca": "Fiat",
+    "modelo": "Toro Freedom Turbo AT6",
+    "ano": "2022/22",
+    "km": 105096,
+    "motor": "1.3 Turbo Flex",
+    "cambio": "Automático",
+    "preco": 102900,
+    "preco_formatado": "R$ 102.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "etios-cross",
+    "marca": "Toyota",
+    "modelo": "Etios HB Cross 1.5",
+    "ano": "2013/14",
+    "km": 192512,
+    "motor": "1.5 Flex",
+    "cambio": "Manual",
+    "preco": 47900,
+    "preco_formatado": "R$ 47.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "bmw-x1-s20i",
+    "marca": "BMW",
+    "modelo": "X1 S20i ActiveFlex",
+    "ano": "2018/18",
+    "km": 79781,
+    "motor": "2.0 Turbo Flex",
+    "cambio": "Automático",
+    "preco": 109900,
+    "preco_formatado": "R$ 109.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "miura-1-8",
+    "marca": "Miura",
+    "modelo": "1.8 AP 5 Marchas",
+    "ano": "1984/84",
+    "km": null,
+    "motor": "1.8 Gasolina",
+    "cambio": "Manual",
+    "preco": 111900,
+    "preco_formatado": "R$ 111.900,00",
+    "tag": "Relíquia",
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "mobi-trekking",
+    "marca": "Fiat",
+    "modelo": "Mobi Trekking 1.0",
+    "ano": "2024/25",
+    "km": 46849,
+    "motor": "1.0 Flex",
+    "cambio": "Manual",
+    "preco": 66900,
+    "preco_formatado": "R$ 66.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "onix-ltz",
+    "marca": "Chevrolet",
+    "modelo": "Onix LTZ 1.4",
+    "ano": "2019/19",
+    "km": 78847,
+    "motor": "1.4 Flex",
+    "cambio": "Automático",
+    "preco": 69900,
+    "preco_formatado": "R$ 69.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "strada-endurance",
+    "marca": "Fiat",
+    "modelo": "Strada Endurance CS 1.4",
+    "ano": "2022/23",
+    "km": null,
+    "motor": "1.4 Flex",
+    "cambio": "Manual",
+    "preco": 74900,
+    "preco_formatado": "R$ 74.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "sportage-ex",
+    "marca": "Kia",
+    "modelo": "Sportage EX 2.0",
+    "ano": "2014/14",
+    "km": 152992,
+    "motor": "2.0 Flex",
+    "cambio": "Automático",
+    "preco": 78900,
+    "preco_formatado": "R$ 78.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  },
+  {
+    "id": "fiorino-endurance",
+    "marca": "Fiat",
+    "modelo": "Fiorino Endurance 1.4",
+    "ano": "2023/24",
+    "km": 109109,
+    "motor": "1.4 Flex",
+    "cambio": "Manual",
+    "preco": 89900,
+    "preco_formatado": "R$ 89.900,00",
+    "tag": null,
+    "fotos": [
+      "foto-1.jpg"
+    ]
+  }
+]

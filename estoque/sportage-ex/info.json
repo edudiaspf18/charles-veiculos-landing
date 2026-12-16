@@ -1,0 +1,15 @@
+{
+  "id": "sportage-ex",
+  "marca": "Kia",
+  "modelo": "Sportage EX 2.0",
+  "ano": "2014/14",
+  "km": 152992,
+  "motor": "2.0 Flex",
+  "cambio": "Automático",
+  "preco": 78900,
+  "preco_formatado": "R$ 78.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

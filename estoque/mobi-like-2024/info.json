@@ -1,0 +1,15 @@
+{
+  "id": "mobi-like-2024",
+  "marca": "Fiat",
+  "modelo": "Mobi Like 1.0",
+  "ano": "2024/25",
+  "km": 30292,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 61900,
+  "preco_formatado": "R$ 61.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

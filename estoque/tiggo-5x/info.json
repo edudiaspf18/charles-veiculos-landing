@@ -1,0 +1,15 @@
+{
+  "id": "tiggo-5x",
+  "marca": "Caoa Chery",
+  "modelo": "Tiggo 5X T",
+  "ano": "2020/21",
+  "km": 134043,
+  "motor": "1.5 Turbo Flex",
+  "cambio": "Automático CVT",
+  "preco": 82900,
+  "preco_formatado": "R$ 82.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "strada-endurance",
+  "marca": "Fiat",
+  "modelo": "Strada Endurance CS 1.4",
+  "ano": "2022/23",
+  "km": null,
+  "motor": "1.4 Flex",
+  "cambio": "Manual",
+  "preco": 74900,
+  "preco_formatado": "R$ 74.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

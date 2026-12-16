@@ -1,0 +1,15 @@
+{
+  "id": "f1000-s-mwm",
+  "marca": "Ford",
+  "modelo": "F1000 S MWM Diesel",
+  "ano": "1991/91",
+  "km": null,
+  "motor": "3.9 MWM Diesel",
+  "cambio": "Manual",
+  "preco": 89900,
+  "preco_formatado": "R$ 89.900,00",
+  "tag": "Clássico",
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

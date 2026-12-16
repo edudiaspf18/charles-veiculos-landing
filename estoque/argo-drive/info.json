@@ -1,0 +1,15 @@
+{
+  "id": "argo-drive",
+  "marca": "Fiat",
+  "modelo": "Argo Drive 1.0",
+  "ano": "2025/26",
+  "km": 43057,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 80900,
+  "preco_formatado": "R$ 80.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

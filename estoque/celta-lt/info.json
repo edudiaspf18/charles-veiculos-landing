@@ -1,0 +1,15 @@
+{
+  "id": "celta-lt",
+  "marca": "Chevrolet",
+  "modelo": "Celta LT 1.0",
+  "ano": "2014/15",
+  "km": 110196,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 40900,
+  "preco_formatado": "R$ 40.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

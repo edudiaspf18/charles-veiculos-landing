@@ -72,7 +72,7 @@ export function Footer() {
               rel="noopener noreferrer"
               className={cn("rounded-sm font-medium text-zinc-400 underline-offset-4 transition-all duration-200 ease-in-out hover:text-white hover:underline", focusRing)}
             >
-              Winner Tech
+              Winner Digital
             </a>
           </p>
         </div>

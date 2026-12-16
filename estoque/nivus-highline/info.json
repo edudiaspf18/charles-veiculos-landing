@@ -1,0 +1,15 @@
+{
+  "id": "nivus-highline",
+  "marca": "Volkswagen",
+  "modelo": "Nivus Highline TSI",
+  "ano": "2022/22",
+  "km": 70369,
+  "motor": "1.0 Turbo TSI",
+  "cambio": "Automático",
+  "preco": 109900,
+  "preco_formatado": "R$ 109.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

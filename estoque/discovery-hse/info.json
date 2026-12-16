@@ -1,0 +1,15 @@
+{
+  "id": "discovery-hse",
+  "marca": "Land Rover",
+  "modelo": "Discovery TD6 HSE Blindada",
+  "ano": "2019/20",
+  "km": 98631,
+  "motor": "3.0 Diesel",
+  "cambio": "Automático",
+  "preco": 279900,
+  "preco_formatado": "R$ 279.900,00",
+  "tag": "Blindada",
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

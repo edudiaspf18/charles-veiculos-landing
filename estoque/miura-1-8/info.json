@@ -1,0 +1,15 @@
+{
+  "id": "miura-1-8",
+  "marca": "Miura",
+  "modelo": "1.8 AP 5 Marchas",
+  "ano": "1984/84",
+  "km": null,
+  "motor": "1.8 Gasolina",
+  "cambio": "Manual",
+  "preco": 111900,
+  "preco_formatado": "R$ 111.900,00",
+  "tag": "Relíquia",
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

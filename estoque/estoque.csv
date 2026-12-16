@@ -1,0 +1,27 @@
+﻿id;marca;modelo;ano;km;motor;cambio;preco;tag;fotos
+creta-limited;Hyundai;Creta Limited;2023/24;39000;1.0 Turbo;Automático;122900;;creta-limited/foto-1.jpg
+discovery-hse;Land Rover;Discovery TD6 HSE Blindada;2019/20;98631;3.0 Diesel;Automático;279900;Blindada;discovery-hse/foto-1.jpg
+creta-comfort;Hyundai;Creta Comfort;2023/24;69440;1.0 Turbo;Automático;112900;;creta-comfort/foto-1.jpg
+nivus-highline;Volkswagen;Nivus Highline TSI;2022/22;70369;1.0 Turbo TSI;Automático;109900;;nivus-highline/foto-1.jpg
+f1000-s-mwm;Ford;F1000 S MWM Diesel;1991/91;;3.9 MWM Diesel;Manual;89900;Clássico;f1000-s-mwm/foto-1.jpg
+argo-drive;Fiat;Argo Drive 1.0;2025/26;43057;1.0 Flex;Manual;80900;;argo-drive/foto-1.jpg
+celta-lt;Chevrolet;Celta LT 1.0;2014/15;110196;1.0 Flex;Manual;40900;;celta-lt/foto-1.jpg
+toro-freedom;Fiat;Toro Freedom 4x4;2017/17;103224;2.0 Turbo Diesel;Manual;79900;;toro-freedom/foto-1.jpg
+hb20-comfort;Hyundai;HB20 Comfort 1.0;2019/19;90817;1.0 Flex;Manual;59900;;hb20-comfort/foto-1.jpg
+mobi-like-2023;Fiat;Mobi Like 1.0;2023/24;61779;1.0 Flex;Manual;55900;;mobi-like-2023/foto-1.jpg
+onix-lt2;Chevrolet;Onix LT2 1.0;2025/25;35955;1.0 Flex;Manual;72900;;onix-lt2/foto-1.jpg
+gol-special;Volkswagen;Gol Special MB 1.0;2015/16;133265;1.0 Flex;Manual;42900;;gol-special/foto-1.jpg
+mobi-like-2024;Fiat;Mobi Like 1.0;2024/25;30292;1.0 Flex;Manual;61900;;mobi-like-2024/foto-1.jpg
+tiggo-5x;Caoa Chery;Tiggo 5X T;2020/21;134043;1.5 Turbo Flex;Automático CVT;82900;;tiggo-5x/foto-1.jpg
+fox-comfort;Volkswagen;Fox 1.6 Comfort;2016/16;128964;1.6 Flex;Manual;49900;;fox-comfort/foto-1.jpg
+kicks-sv;Nissan;Kicks SV CVT 1.6;2017/18;110482;1.6 Flex;Automático CVT;78900;;kicks-sv/foto-1.jpg
+ka-se;Ford;Ka SE 1.0;2018/19;127642;1.0 Flex;Manual;44900;;ka-se/foto-1.jpg
+toro-freedom-2022;Fiat;Toro Freedom Turbo AT6;2022/22;105096;1.3 Turbo Flex;Automático;102900;;toro-freedom-2022/foto-1.jpg
+etios-cross;Toyota;Etios HB Cross 1.5;2013/14;192512;1.5 Flex;Manual;47900;;etios-cross/foto-1.jpg
+bmw-x1-s20i;BMW;X1 S20i ActiveFlex;2018/18;79781;2.0 Turbo Flex;Automático;109900;;bmw-x1-s20i/foto-1.jpg
+miura-1-8;Miura;1.8 AP 5 Marchas;1984/84;;1.8 Gasolina;Manual;111900;Relíquia;miura-1-8/foto-1.jpg
+mobi-trekking;Fiat;Mobi Trekking 1.0;2024/25;46849;1.0 Flex;Manual;66900;;mobi-trekking/foto-1.jpg
+onix-ltz;Chevrolet;Onix LTZ 1.4;2019/19;78847;1.4 Flex;Automático;69900;;onix-ltz/foto-1.jpg
+strada-endurance;Fiat;Strada Endurance CS 1.4;2022/23;;1.4 Flex;Manual;74900;;strada-endurance/foto-1.jpg
+sportage-ex;Kia;Sportage EX 2.0;2014/14;152992;2.0 Flex;Automático;78900;;sportage-ex/foto-1.jpg
+fiorino-endurance;Fiat;Fiorino Endurance 1.4;2023/24;109109;1.4 Flex;Manual;89900;;fiorino-endurance/foto-1.jpg

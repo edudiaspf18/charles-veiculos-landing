@@ -1,0 +1,15 @@
+{
+  "id": "onix-ltz",
+  "marca": "Chevrolet",
+  "modelo": "Onix LTZ 1.4",
+  "ano": "2019/19",
+  "km": 78847,
+  "motor": "1.4 Flex",
+  "cambio": "Automático",
+  "preco": 69900,
+  "preco_formatado": "R$ 69.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

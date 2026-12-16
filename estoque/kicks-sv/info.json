@@ -1,0 +1,15 @@
+{
+  "id": "kicks-sv",
+  "marca": "Nissan",
+  "modelo": "Kicks SV CVT 1.6",
+  "ano": "2017/18",
+  "km": 110482,
+  "motor": "1.6 Flex",
+  "cambio": "Automático CVT",
+  "preco": 78900,
+  "preco_formatado": "R$ 78.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

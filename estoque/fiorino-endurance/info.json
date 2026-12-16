@@ -1,0 +1,15 @@
+{
+  "id": "fiorino-endurance",
+  "marca": "Fiat",
+  "modelo": "Fiorino Endurance 1.4",
+  "ano": "2023/24",
+  "km": 109109,
+  "motor": "1.4 Flex",
+  "cambio": "Manual",
+  "preco": 89900,
+  "preco_formatado": "R$ 89.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

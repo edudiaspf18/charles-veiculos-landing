@@ -1,0 +1,15 @@
+{
+  "id": "hb20-comfort",
+  "marca": "Hyundai",
+  "modelo": "HB20 Comfort 1.0",
+  "ano": "2019/19",
+  "km": 90817,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 59900,
+  "preco_formatado": "R$ 59.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

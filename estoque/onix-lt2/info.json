@@ -1,0 +1,15 @@
+{
+  "id": "onix-lt2",
+  "marca": "Chevrolet",
+  "modelo": "Onix LT2 1.0",
+  "ano": "2025/25",
+  "km": 35955,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 72900,
+  "preco_formatado": "R$ 72.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

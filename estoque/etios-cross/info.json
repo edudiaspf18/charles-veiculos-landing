@@ -1,0 +1,15 @@
+{
+  "id": "etios-cross",
+  "marca": "Toyota",
+  "modelo": "Etios HB Cross 1.5",
+  "ano": "2013/14",
+  "km": 192512,
+  "motor": "1.5 Flex",
+  "cambio": "Manual",
+  "preco": 47900,
+  "preco_formatado": "R$ 47.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "creta-comfort",
+  "marca": "Hyundai",
+  "modelo": "Creta Comfort",
+  "ano": "2023/24",
+  "km": 69440,
+  "motor": "1.0 Turbo",
+  "cambio": "Automático",
+  "preco": 112900,
+  "preco_formatado": "R$ 112.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

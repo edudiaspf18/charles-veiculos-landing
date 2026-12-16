@@ -1,0 +1,15 @@
+{
+  "id": "ka-se",
+  "marca": "Ford",
+  "modelo": "Ka SE 1.0",
+  "ano": "2018/19",
+  "km": 127642,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 44900,
+  "preco_formatado": "R$ 44.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

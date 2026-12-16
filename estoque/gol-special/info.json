@@ -1,0 +1,15 @@
+{
+  "id": "gol-special",
+  "marca": "Volkswagen",
+  "modelo": "Gol Special MB 1.0",
+  "ano": "2015/16",
+  "km": 133265,
+  "motor": "1.0 Flex",
+  "cambio": "Manual",
+  "preco": 42900,
+  "preco_formatado": "R$ 42.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

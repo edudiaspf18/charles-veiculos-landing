@@ -1,0 +1,15 @@
+{
+  "id": "creta-limited",
+  "marca": "Hyundai",
+  "modelo": "Creta Limited",
+  "ano": "2023/24",
+  "km": 39000,
+  "motor": "1.0 Turbo",
+  "cambio": "Automático",
+  "preco": 122900,
+  "preco_formatado": "R$ 122.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}

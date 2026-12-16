@@ -1,0 +1,15 @@
+{
+  "id": "toro-freedom",
+  "marca": "Fiat",
+  "modelo": "Toro Freedom 4x4",
+  "ano": "2017/17",
+  "km": 103224,
+  "motor": "2.0 Turbo Diesel",
+  "cambio": "Manual",
+  "preco": 79900,
+  "preco_formatado": "R$ 79.900,00",
+  "tag": null,
+  "fotos": [
+    "foto-1.jpg"
+  ]
+}
